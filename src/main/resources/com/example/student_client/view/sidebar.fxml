@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Separator?>
+
+<?import org.kordamp.bootstrapfx.BootstrapFX?>
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.student_client.controller.SidebarController"
+      spacing="10"
+      prefWidth="220"
+      styleClass="border,border-2,bg-info">
+    <stylesheets><BootstrapFX fx:factory="bootstrapFXStylesheet"/></stylesheets>
+    <padding>
+        <Insets top="15" right="15" bottom="15" left="15"/>
+    </padding>
+
+    <Label text="Student Client" styleClass="text-primary,h3"/>
+    <Separator />
+    <Button text="Dashboard" fx:id="dashboardBtn"
+            styleClass="btn,btn-primary,w-full"/>
+
+    <Button text="Users"
+            styleClass="btn,btn-outline-light,w-full"/>
+
+    <Button text="Settings"
+            styleClass="btn,btn-outline-light,w-full"/>
+
+    <Button text="Logout"
+            styleClass="btn,btn-danger,w-full"/>
+</VBox>
+
+<!--//779,070,115-->
